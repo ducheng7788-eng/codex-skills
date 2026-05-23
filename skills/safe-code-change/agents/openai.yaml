@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Code Change"
+  short_description: "Make code changes with safety-first guardrails."
+  default_prompt: "Apply this code change safely, preserving existing behavior and tests."

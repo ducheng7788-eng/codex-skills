@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Security Review"
+  short_description: "Review code for practical security risks."
+  default_prompt: "Review this code change for security risks and suggest safe fixes."

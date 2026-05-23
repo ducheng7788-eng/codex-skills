@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enterprise Minimal Design"
+  short_description: "Create premium big-tech minimalist interfaces."
+  default_prompt: "Design this interface with premium enterprise minimal aesthetics."
