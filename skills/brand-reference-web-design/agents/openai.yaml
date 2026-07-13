@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Reference Web Design"
+  short_description: "Create original branded pages from reference URLs or images"
+  default_prompt: "Use $brand-reference-web-design to turn this reference and my brand context into an original page preview and runnable implementation."
