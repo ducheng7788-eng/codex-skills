@@ -10,15 +10,15 @@ Extract design logic, not the source design. Rebuild information architecture, v
 ## Workflow
 
 1. Inspect the current project before editing. Preserve its framework, behavior, content constraints, and user changes.
-2. Inspect every supplied reference. For a URL, use an available browser or fetch tool; if access fails, ask for a screenshot. For an image, inspect the actual file rather than guessing from its filename.
+2. Inspect every reference. For a URL, use an available browser or fetch tool; if access fails, ask for a screenshot. For an image, inspect the file rather than guessing.
 3. Read `references/reference-analysis.md`. Record abstract reference traits, separating visible evidence from inference.
 4. Read `references/brand-analysis.md`. Record target-brand facts, user-stated constraints, inferred traits, conflicts, audience, message, and primary action.
-5. Ask one critical question only when missing reference, brand, page purpose, rights, or project context would materially change the result. Otherwise continue and label assumptions.
+5. Ask one critical question only when missing context would materially change the result. Otherwise continue and label assumptions.
 6. Define a new content hierarchy and brand-led design direction before writing code. Do not map source sections one-to-one.
 7. Produce both a visual preview and runnable code. Adapt to the existing project when present; otherwise create lightweight responsive HTML that opens directly.
-8. Read `references/originality-guardrails.md`. Compare the result with the source and revise any overly similar structure, composition, component, copy, or proprietary visual.
+8. Read `references/originality-guardrails.md`. Compare with the source and revise overly similar structure, composition, components, copy, or proprietary visuals.
 9. Read `references/delivery-checklist.md`. Validate desktop and mobile rendering, functionality, accessibility, brand fit, and originality. Run `scripts/validate-delivery.py <output-dir>` for standalone HTML deliveries.
-10. Report only checks actually performed and clearly identify placeholders, inaccessible sources, and unverified behavior.
+10. Report only performed checks and identify placeholders, inaccessible sources, and unverified behavior.
 
 ## Required output
 
@@ -29,7 +29,7 @@ Extract design logic, not the source design. Rebuild information architecture, v
 - Runnable webpage code
 - Brand, responsive, accessibility, functionality, and originality QA result
 
-Do not stop after a plan or promise future delivery when the user asked for generation. Continue through preview, implementation, and validation unless blocked by missing required input or authority.
+When generation was requested, continue through preview, implementation, and validation unless blocked by missing input or authority.
 
 ## Quick decisions
 

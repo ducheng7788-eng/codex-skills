@@ -4,3 +4,5 @@
 .env.*
 node_modules/
 .worktrees/
+__pycache__/
+*.pyc
